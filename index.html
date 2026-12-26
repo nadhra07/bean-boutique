@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Bean Boutique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Bean Boutique</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="coffee.html">Coffee</a></li>
+        <li><a href="equipment.html">Equipment</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your neighbourhood coffee, now online</h1>
+      <p>Fresh blends, brewing gear and events.</p>
+    </section>
+    
+<section class="slideshow" aria-label="Featured">
+  <figure class="slide">
+    <img class="photo" src="images/beans.jpg" alt="Roasted coffee beans">
+    <figcaption>House blend, freshly roasted</figcaption>
+  </figure>
+  <figure class="slide" hidden>
+    <img class="photo" src="images/equipment.jpg" alt="Espresso machine">
+    <figcaption>Brew café-style at home</figcaption>
+  </figure>
+  <figure class="slide" hidden>
+    <img class="photo" src="images/people.jpg" alt="People enjoying coffee">
+    <figcaption>Join our tasting events</figcaption>
+  </figure>
+  <button type="button" id="pause">Pause</button>
+  <button type="button" id="next">Next photo</button>
+</section>
+<dialog id="offer" aria-labelledby="offer-title">
+  <h2 id="offer-title">10% off your first order</h2>
+  <form method="dialog">
+    <label for="email">Email address</label>
+    <input type="email" id="email" name="email" required>
+    <button type="submit">Get my discount</button>
+    <button type="submit" formnovalidate>No thanks</button>
+  </form>
+</dialog>
+<script src="script.js"></script>
+    <section class="cards" aria-label="Explore">
+      <article class="card">
+        <h2><a href="coffee.html">Our coffee</a></h2>
+        <p>Blends and single origins.</p>
+      </article>
+      <article class="card">
+        <h2><a href="equipment.html">Brewing gear</a></h2>
+        <p>From French presses to espresso machines.</p>
+      </article>
+      <article class="card">
+        <h2><a href="events.html">Events</a></h2>
+        <p>Tastings, classes and roaster meet-ups.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Bean Boutique</p>
+  </footer>
+
+</body>
+</html>

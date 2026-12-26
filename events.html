@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Bean Boutique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Bean Boutique</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="coffee.html">Coffee</a></li>
+        <li><a href="equipment.html">Equipment</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="search">
+      <h1>Events and workshops</h1>
+    </section>
+
+    <section class="cards" aria-label="Upcoming events">
+      <article class="card">
+        <h2>Coffee tasting</h2>
+        <p><time datetime="2027-01-16">16 January 2027</time></p>
+        <p>Compare three of our coffees.</p>
+      </article>
+      <article class="card">
+        <h2>Brewing class</h2>
+        <p><time datetime="2027-01-30">30 January 2027</time></p>
+        <p>Learn pour-over and French press.</p>
+      </article>
+      <article class="card">
+        <h2>Meet the roaster</h2>
+        <p><time datetime="2027-02-13">13 February 2027</time></p>
+        <p>Hear how our beans are roasted.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Sign up</h2>
+      <form id="signup">
+        <label for="first">First name</label>
+        <input type="text" id="first" autocomplete="given-name" required>
+        <label for="last">Last name</label>
+        <input type="text" id="last" autocomplete="family-name" required>
+        <label for="email">Email address</label>
+        <input type="email" id="email" autocomplete="email" required>
+        <label for="event">Event</label>
+        <select id="event">
+          <option>Coffee tasting</option>
+          <option>Brewing class</option>
+          <option>Meet the roaster</option>
+        </select>
+        <button type="submit">Sign up by email</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Find us in North Legon</h2>
+      <iframe class="map" title="Map of North Legon, Accra" src="https://www.google.com/maps?q=North+Legon,+Accra&amp;output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Bean Boutique</p>
+  </footer>
+
+  <script src="events.js"></script>
+</body>
+</html>

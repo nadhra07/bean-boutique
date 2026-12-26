@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee | Bean Boutique</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Bean Boutique</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="coffee.html" aria-current="page">Coffee</a></li>
+        <li><a href="equipment.html">Equipment</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="search">
+      <h1>Our coffee</h1>
+      <label for="search">Search by name, taste or brew method</label>
+      <input type="search" id="search">
+      <p id="result" role="status"></p>
+    </section>
+
+    <section class="cards" aria-label="Coffee catalogue">
+      <article class="card">
+        <a class="glightbox" href="images/house.jpg">
+          <img class="thumb" src="images/house.jpg" alt="House Blend">
+        </a>
+        <h2>House Blend</h2>
+        <p>A smooth everyday coffee.</p>
+        <p>Tastes of: chocolate, caramel</p>
+        <p>Best brewed: espresso, French press</p>
+      </article>
+      <article class="card">
+        <a class="glightbox" href="images/ethiopia.jpg">
+          <img class="thumb" src="images/ethiopia.jpg" alt="Ethiopia Single Origin">
+        </a>
+        <h2>Ethiopia Single Origin</h2>
+        <p>Light and bright.</p>
+        <p>Tastes of: berry, citrus</p>
+        <p>Best brewed: pour-over</p>
+      </article>
+      <article class="card">
+        <a class="glightbox" href="images/colombia.jpg">
+          <img class="thumb" src="images/colombia.jpg" alt="Colombia Single Origin">
+        </a>
+        <h2>Colombia Single Origin</h2>
+        <p>Balanced and sweet.</p>
+        <p>Tastes of: red apple, toffee</p>
+        <p>Best brewed: filter, AeroPress</p>
+      </article>
+    </section>
+
+    <section class="share" aria-labelledby="share-title">
+      <h2 id="share-title">Share our coffee</h2>
+      <div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+        <a class="a2a_button_facebook"></a>
+        <a class="a2a_button_whatsapp"></a>
+        <a class="a2a_button_email"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Bean Boutique</p>
+  </footer>
+
+  <script async src="https://static.addtoany.com/menu/page.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+  <script src="coffee.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
